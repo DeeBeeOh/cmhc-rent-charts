@@ -1,0 +1,5 @@
+{
+  "labels": ["Vancouver", "Toronto", "Ottawa", "Halifax", "Calgary", "Edmonton", "Montréal"],
+  "turnover": [2687, 2446, 2175, 2076, 1886, 1622, 1590],
+  "existing": [2333, 1989, 1963, 1893, 1901, 1629, 1332]
+}
